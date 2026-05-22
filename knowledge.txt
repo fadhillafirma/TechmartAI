@@ -1,0 +1,709 @@
+================================================================================
+TECHMART AI — RAG KNOWLEDGE BASE (knowledge.txt)
+Version: 3.2.1 | Last Updated: 21 May 2026
+Source: TechMart Gadget & Electronics Marketplace
+Language: Bahasa Indonesia / English (Bilingual)
+Encoding: UTF-8 | Chunk format: [CHUNK::{SECTION}::{ID}]
+================================================================================
+
+================================================================================
+[CHUNK::PLATFORM_OVERVIEW::001]
+TAGS: platform, overview, brand, tentang, techmart
+SECTION: 1. Platform Overview & Brand Identity
+================================================================================
+TechMart adalah marketplace elektronik dan gadget terkemuka di Indonesia, didirikan
+pada tahun 2019. Platform ini melayani lebih dari 8,2 juta pengguna aktif bulanan
+dengan lebih dari 450.000 SKU produk dari lebih dari 12.500 seller terverifikasi
+di seluruh Indonesia.
+
+TechMart beroperasi di:
+- Web: techmart.id
+- Aplikasi iOS (App Store)
+- Aplikasi Android (Google Play)
+
+Kantor pusat: Jakarta. Gudang fulfillment: Jakarta, Surabaya, Medan, Makassar, Bali.
+Bahasa yang didukung: Bahasa Indonesia dan Bahasa Inggris.
+
+================================================================================
+[CHUNK::PLATFORM_OVERVIEW::002]
+TAGS: visi, misi, values, brand identity
+SECTION: 1. Platform Overview & Brand Identity
+================================================================================
+VISI: Menjadi ekosistem teknologi konsumen No.1 di Asia Tenggara yang paling dipercaya.
+
+MISI: Menghubungkan konsumen dengan produk elektronik terbaik melalui teknologi,
+transparansi, dan pelayanan prima.
+
+CORE VALUES:
+- Inovasi: Selalu menghadirkan fitur dan pengalaman belanja relevan dengan perkembangan teknologi
+- Kepercayaan: Zero-tolerance terhadap penipuan, produk palsu, dan praktik tidak etis
+- Inklusivitas: Dapat diakses oleh semua segmen masyarakat dari Sabang hingga Merauke
+- Keberlanjutan: Berkomitmen pada praktik bisnis yang ramah lingkungan dan bertanggung jawab
+
+================================================================================
+[CHUNK::PLATFORM_OVERVIEW::003]
+TAGS: statistik, data, metrik, platform stats
+SECTION: 1. Platform Overview & Brand Identity
+================================================================================
+STATISTIK PLATFORM (Q4 2024):
+- Pengguna Aktif Bulanan   : 8,2 Juta
+- Total SKU Produk         : 450.000+ (diperbarui harian)
+- Seller Terverifikasi     : 12.500+ (Official + Individual)
+- Rata-rata Rating Seller  : 4,6 / 5,0 (berdasarkan 50 juta+ ulasan)
+- Waktu Pengiriman Rata-rata: 1–3 hari kerja (Jabodetabek)
+- Success Rate Transaksi   : 99,2% (termasuk COD & digital)
+- NPS (Net Promoter Score) : 72 (benchmark industri: 45)
+- Respons Customer Service : < 2 menit (Live Chat 24/7)
+- AOV (Average Order Value): ~Rp 850.000
+
+================================================================================
+[CHUNK::CATALOG::001]
+TAGS: kategori, produk, catalog, smartphone, laptop, audio
+SECTION: 2. Product Catalog & Category Management
+================================================================================
+HIERARKI KATEGORI PRODUK (Sistem L1 → L2 → L3):
+
+Smartphone:
+  Android > Mid-range (3–5jt) → Samsung Galaxy A55, Xiaomi 14T
+  Android > Flagship (>10jt)  → Samsung Galaxy S25, Google Pixel 9
+  iOS > Flagship (>15jt)      → iPhone 16 Pro, iPhone 15
+  Rugged Phone > Outdoor Grade → Blackview BL9000 Pro
+
+Laptop & PC:
+  Laptop Gaming > High-end GPU → ASUS ROG Zephyrus G16, MSI Titan GT77
+  Ultrabook > Bisnis/Profesional → MacBook Air M3, Dell XPS 13
+  Chromebook > Pendidikan → HP Chromebook 14
+
+Audio:
+  TWS Earbuds > ANC → Sony WF-1000XM5, AirPods Pro 2
+  Headphone > Over-ear Studio → Sennheiser HD 660S2
+  Speaker Portable → JBL Charge 5, Bose SoundLink Max
+
+Wearable:
+  Smartwatch > Kesehatan & Fitness → Apple Watch Series 10, Galaxy Watch 7
+  Smartband → Xiaomi Smart Band 9, Fitbit Inspire 3
+
+Kamera:
+  Mirrorless > Full-frame → Sony A7C II, Nikon Z6 III
+  Action Cam → GoPro Hero 13 Black, DJI Osmo Action 4
+
+Aksesoris:
+  Charger & Kabel > GaN Charger → Anker Prime 240W, Baseus
+  Case & Pelindung, Power Bank, Mouse, Keyboard
+
+Smart Home:
+  Smart Speaker > AI Assistant → Google Nest Audio, Amazon Echo Pop
+  Smart Lighting → Philips Hue, Govee RGBIC
+  Smart Security → TP-Link Tapo Cam, Ezviz
+
+Gaming:
+  Console > Portable → Nintendo Switch OLED, Steam Deck OLED
+  Console > Home → PlayStation 5, Xbox Series X
+  Gaming Peripheral → HyperX, Razer, Logitech
+
+Networking:
+  Router WiFi > WiFi 6E/7 → ASUS ZenWiFi Pro ET12, TP-Link Deco XE75
+  Switch & NAS → Synology, QNAP
+
+================================================================================
+[CHUNK::CATALOG::002]
+TAGS: atribut produk, SKU, format, spesifikasi
+SECTION: 2. Product Catalog & Category Management
+================================================================================
+ATRIBUT PRODUK WAJIB:
+- SKU / Product ID   : Format TM-[KATEGORI]-[6DIGIT]. Contoh: TM-SPH-001234
+- Nama Produk        : Maks 120 karakter, harus mengandung brand + model
+- Brand / Merek      : Harus dari whitelist brand terverifikasi TechMart
+- Kondisi            : Baru (New) | Rekondisi (Refurbished) | Bekas (Used)
+- Garansi            : Resmi | Distributor | Toko | Tanpa Garansi
+- Berat & Dimensi    : Wajib untuk perhitungan ongkir
+- Spesifikasi Teknis : Mengikuti template per kategori
+- Foto Produk        : Min 3 foto (utama, samping, belakang), min 800x800px
+
+ATRIBUT OPSIONAL:
+- Video Produk (maks 60 detik, MP4/MOV)
+- Sertifikasi: TKDN, SNI, FCC, CE
+
+================================================================================
+[CHUNK::CATALOG::003]
+TAGS: produk terlarang, banned, prohibited, palsu, counterfeit
+SECTION: 2. Product Catalog & Category Management
+================================================================================
+PRODUK YANG DILARANG DI TECHMART (Zero-Tolerance Policy):
+Pelanggaran mengakibatkan penghapusan listing dan pemblokiran akun seller.
+
+1. Produk palsu / KW / replika yang menggunakan merek resmi tanpa izin
+2. Perangkat penyadapan tersembunyi (spy cam, keylogger hardware tanpa disclosure)
+3. Drone tanpa izin frekuensi SDPPI / Kemkominfo
+4. Radio komunikasi (HT) tanpa sertifikasi Postel
+5. Produk dengan klaim palsu (charger palsu berlabel "original")
+6. Barang elektronik bekas yang dijual sebagai "baru"
+7. Chip/komponen yang dimodifikasi untuk menghindari DRM
+8. Perangkat jammer sinyal (WiFi jammer, GPS jammer, phone jammer)
+9. Software bajakan atau lisensi ilegal (fisik maupun digital)
+
+================================================================================
+[CHUNK::PRICING::001]
+TAGS: harga, pricing, MAP, price parity, flash sale
+SECTION: 3. Pricing, Promo & Voucher System
+================================================================================
+STRUKTUR HARGA TECHMART:
+TechMart menerapkan Marketplace Price Parity — harga di TechMart tidak boleh
+lebih tinggi dari harga yang sama di platform lain.
+
+Tipe-tipe harga:
+- Harga Normal      : Harga dasar tanpa diskon, diatur seller
+- Harga Coret       : Harga sebelum diskon (harus valid, bukan inflated)
+- Harga Flash Sale  : Diskon 30–90%, durasi 2–6 jam
+- Harga Grosir      : Diskon untuk pembelian qty tertentu (min 3 unit)
+- Harga Member      : Diskon khusus Silver/Gold/Platinum member (otomatis)
+- Harga Bundling    : Paket produk + aksesoris dengan harga spesial
+- Harga Pre-Order   : Bayar di muka, perlu verifikasi admin
+
+Minimum Advertised Price (MAP): Berlaku untuk brand dengan perjanjian distribusi
+eksklusif. Seller tidak boleh menjual di bawah harga MAP yang ditetapkan.
+
+================================================================================
+[CHUNK::PRICING::002]
+TAGS: voucher, kupon, diskon, kode promo, promo code
+SECTION: 3. Pricing, Promo & Voucher System
+================================================================================
+KODE VOUCHER AKTIF:
+- TECHFEST25   : Diskon 25% kategori Laptop, min. belanja Rp 5.000.000
+- FIRSTBUY     : Diskon Rp 100.000 untuk pembelian pertama, semua kategori
+- ONGKIRGRATIS : Gratis ongkir semua kurir, min. belanja Rp 200.000
+- FLASHDEAL50  : Diskon 50% produk terpilih, berlaku 12.00–14.00 WIB
+- TECHPAY20    : Cashback 20% via TechPay Wallet, maks Rp 150.000
+- SMARTHOME15  : Diskon 15% kategori Smart Home & IoT devices
+- B2B_CORP10   : Diskon 10% + invoice NET-30 untuk akun bisnis verified
+
+CARA MENGGUNAKAN VOUCHER:
+1. Masuk ke keranjang belanja (Shopping Cart)
+2. Klik "Tambah Voucher / Masukkan Kode Promo"
+3. Ketik kode voucher dan klik "Terapkan"
+4. Diskon akan otomatis terpotong dari total belanja
+
+================================================================================
+[CHUNK::PRICING::003]
+TAGS: techcoins, cashback, reward, poin, koin
+SECTION: 3. Pricing, Promo & Voucher System
+================================================================================
+TECHCOINS — MATA UANG VIRTUAL TECHMART:
+1 TechCoin = Rp 1
+
+CARA MENDAPATKAN TECHCOINS:
+- Pembelian Produk  : 1% (Bronze) hingga 3% (Platinum) dari nilai produk
+- Menulis Ulasan    : +50 per ulasan berfoto/video, +100 ulasan terverifikasi
+- Referral Teman    : +500 jika teman melakukan transaksi pertama
+- Check-in Harian   : +5 per hari (bonus 100 untuk 10 hari berturut-turut)
+- Flash Sale        : +20 per partisipasi
+
+ATURAN PENGGUNAAN TECHCOINS:
+- Cashback dikreditkan 3 hari kerja setelah transaksi status "Diterima"
+- Minimum redeem     : Rp 5.000 (5.000 TechCoins)
+- Maksimum penggunaan: 50% dari total nilai transaksi per order
+- Masa berlaku       : 12 bulan dari tanggal terakhir earn/redeem
+- Tidak dapat diuangkan (non-refundable ke uang tunai)
+
+================================================================================
+[CHUNK::SHIPPING::001]
+TAGS: kurir, pengiriman, logistik, ongkir, ekspedisi
+SECTION: 4. Layanan Pengiriman & Logistik
+================================================================================
+MITRA KURIR TECHMART:
+
+JNE         : REG, YES, OKE, Trucking | 1–7 hari | Seluruh Indonesia
+J&T Express : Express, Cargo          | 1–5 hari | Seluruh Indonesia
+SiCepat     : HALU, BEST, Cargo       | 1–3 hari | Jawa + Bali
+Anteraja    : Same Day, Next Day      | 0–1 hari | Jawa Bali Sumatera
+GoSend      : Instant, Same Day       | 2–4 jam  | Dalam kota
+Lalamove    : Motor, Mobil, Pickup    | 1–3 jam  | 20 kota besar
+TIKI        : ONS, REG, Economy       | 1–7 hari | Seluruh Indonesia
+Pos Indonesia: Paket Biasa, Kilat     | 2–14 hari| Seluruh Indonesia
+TechMart Xpress: Same Day Fulfillment | 0–1 hari | Jabodetabek
+Ninja Express: Standard, Express      | 1–5 hari | Jawa + Sumatera
+
+Semua kurir (kecuali Pos Indonesia) mendukung real-time tracking.
+
+================================================================================
+[CHUNK::SHIPPING::002]
+TAGS: gratis ongkir, free shipping, subsidi ongkir
+SECTION: 4. Layanan Pengiriman & Logistik
+================================================================================
+CARA MENDAPATKAN GRATIS ONGKIR:
+
+1. Seller Subsidi Ongkir  : Seller memilih menanggung ongkir sebagai promo
+2. Voucher ONGKIRGRATIS   : Masukkan kode promo di checkout, min. Rp 200.000
+3. Member Platinum        : Otomatis gratis ongkir SEMUA transaksi tanpa minimum
+4. TechMart Fulfillment   : Produk dari gudang TechMart, min. Rp 300.000
+5. Flash Sale Event       : Periode tertentu: free shipping semua produk
+6. Bundle + Jasa Instalasi: Pembelian dengan jasa instalasi: ongkir gratis
+
+================================================================================
+[CHUNK::SHIPPING::003]
+TAGS: klaim, kehilangan, kerusakan, paket, rusak, hilang
+SECTION: 4. Layanan Pengiriman & Logistik
+================================================================================
+PROSEDUR KLAIM KEHILANGAN / KERUSAKAN PENGIRIMAN:
+
+Langkah 1: Laporkan ke CS TechMart dalam 2x24 jam setelah resi menunjukkan
+           status "Terkirim"
+
+Langkah 2: Siapkan bukti dokumentasi:
+           - Foto atau video unboxing (SANGAT DISARANKAN untuk produk >Rp 500.000)
+           - Screenshot resi pengiriman
+           - Foto kondisi packaging luar
+
+Langkah 3: CS akan membuka tiket investigasi ke kurir — proses 3–7 hari kerja
+
+Langkah 4: Jika terbukti hilang/rusak:
+           - Refund 100%, ATAU
+           - Kirim ulang produk baru (pilihan ada di tangan pembeli)
+
+Langkah 5: Untuk produk >Rp 5.000.000 WAJIB menggunakan asuransi pengiriman
+           "TechMart Shield" yang dapat diaktifkan saat checkout.
+
+================================================================================
+[CHUNK::PAYMENT::001]
+TAGS: pembayaran, metode bayar, payment method, transfer, kartu kredit
+SECTION: 5. Sistem Pembayaran & Keamanan Transaksi
+================================================================================
+METODE PEMBAYARAN TERSEDIA:
+
+E-Wallet    : GoPay, OVO, ShopeePay, DANA, LinkAja | Limit Rp 20 juta/hari
+Transfer Bank: BCA, Mandiri, BNI, BRI, BSI, CIMB, Permata | Tanpa batas
+Virtual Account: Semua bank di atas + 15 bank lainnya | Maks Rp 500 juta
+Kartu Kredit/Debit: Visa, Mastercard, JCB, Amex | Sesuai limit kartu, 0–3% fee
+Cicilan 0%  : BCA, Mandiri, BNI, BRI | Tenor 3–24 bulan | Min Rp 500.000
+TechPay Wallet: Dompet digital TechMart | Limit Rp 50 juta | Gratis
+QRIS        : Semua QRIS merchant | Maks Rp 10 juta/transaksi | Gratis
+COD         : Area tertentu | Maks Rp 5 juta | Admin Rp 5.000
+Paylater    : Akulaku, Kredivo, TechPay Later | Sesuai limit kredit
+Crypto      : USDT, BTC via mitra exchange | Ekuivalen <Rp 100 juta | 1% fee
+Invoice NET30: Khusus akun Business Verified | Tanpa batas | Negosiasi
+
+================================================================================
+[CHUNK::PAYMENT::002]
+TAGS: keamanan, fraud, escrow, 2FA, anti-penipuan, keamanan transaksi
+SECTION: 5. Sistem Pembayaran & Keamanan Transaksi
+================================================================================
+FITUR KEAMANAN TRANSAKSI TECHMART:
+
+TechShield Escrow:
+  Dana pembeli ditahan di rekening escrow TechMart hingga produk diterima dan
+  dikonfirmasi pembeli. Seller baru menerima dana setelah status order "Selesai".
+
+Verifikasi 2FA:
+  Setiap transaksi di atas Rp 1.000.000 memerlukan OTP via SMS atau
+  authenticator app (Google Authenticator / Authy).
+
+AI Fraud Detection:
+  Sistem Machine Learning real-time yang mendeteksi >200 sinyal pola transaksi
+  mencurigakan secara otomatis.
+
+Sertifikasi PCI-DSS Level 1:
+  Data kartu kredit dienkripsi sesuai standar PCI-DSS Level 1 (tertinggi).
+
+SSL/TLS 1.3:
+  Semua komunikasi data dienkripsi menggunakan protokol TLS 1.3 terbaru.
+
+Biometrik Login:
+  Dukungan fingerprint dan Face ID di aplikasi mobile TechMart.
+
+Device Trust:
+  Perangkat baru harus diverifikasi melalui email sebelum dapat bertransaksi.
+
+================================================================================
+[CHUNK::WARRANTY::001]
+TAGS: garansi, warranty, jenis garansi, official, resmi
+SECTION: 6. Garansi, Return & After-Sales Service
+================================================================================
+JENIS GARANSI DI TECHMART:
+
+Garansi Resmi (Official):
+  Cakupan: Cacat pabrik, kerusakan internal non-pengguna
+  Durasi: 1–3 tahun | Klaim: Service center brand resmi
+
+Garansi Distributor:
+  Cakupan: Terbatas sesuai kebijakan distributor
+  Durasi: 6 bulan–1 tahun | Klaim: Toko/distributor
+
+Garansi Toko (Seller):
+  Cakupan: Kerusakan fisik ringan, DOA (Dead on Arrival)
+  Durasi: 7–30 hari | Klaim: Seller langsung via platform
+
+TechMart Protection (Extended Warranty):
+  Cakupan: Extended warranty TechMart
+  Durasi: +1–3 tahun tambahan | Klaim: CS TechMart / mitra
+
+Garansi Extended OEM (contoh: AppleCare+):
+  Program brand resmi
+  Durasi: +1–2 tahun | Klaim: Apple Store / authorized reseller
+
+================================================================================
+[CHUNK::WARRANTY::002]
+TAGS: return, refund, pengembalian barang, DOA, tidak sesuai
+SECTION: 6. Garansi, Return & After-Sales Service
+================================================================================
+KEBIJAKAN RETURN & REFUND:
+
+Produk DOA (Dead on Arrival):
+  → Return/replace dalam 7 hari, 100% ditanggung seller
+
+Tidak Sesuai Deskripsi:
+  → Return dalam 14 hari, refund penuh TERMASUK ongkir
+
+Rusak saat Pengiriman:
+  → Klaim dalam 2x24 jam, refund/replace ditanggung asuransi
+
+Berubah Pikiran (Change of Mind):
+  → Return dalam 7 hari HANYA jika produk masih SEALED
+  → Biaya ongkir return ditanggung pembeli
+
+Produk Palsu (Terverifikasi):
+  → Return KAPAN SAJA sejak pembelian
+  → Refund penuh + kompensasi TechCoins
+
+Kerusakan karena Pengguna:
+  → Tidak dapat di-return; gunakan garansi jika ada coverage
+
+Produk Digital / Software:
+  → Non-refundable, kecuali terbukti cacat teknis
+
+PROSES REFUND — WAKTU PENCAIRAN:
+  E-wallet & TechPay : 1–2 hari kerja
+  Transfer bank      : 3–5 hari kerja
+  Kartu kredit       : 7–14 hari kerja (tergantung bank)
+  TechCoins          : Instan (langsung di-credit ke akun)
+
+================================================================================
+[CHUNK::SUPPORT::001]
+TAGS: customer service, CS, layanan pelanggan, kontak, bantuan
+SECTION: 7. Customer Support & Escalation Protocol
+================================================================================
+JALUR LAYANAN CUSTOMER SERVICE TECHMART:
+
+Live Chat (App/Web)     : 24/7 non-stop | Respons <2 menit | Prioritas P1
+WhatsApp Business       : 07.00–22.00 WIB | Respons <5 menit | Prioritas P1
+Email Support           : 24/7 (reply Senin–Minggu) | Respons <4 jam | P2
+Telepon 0800-TECHMART   : 08.00–21.00 WIB | Langsung terhubung | P1 Urgent
+Sosial Media (IG/X)     : 08.00–22.00 WIB | Respons <30 menit | P2
+Help Center (FAQ)       : 24/7 self-service | Instant | P3
+Komunitas TechMart      : 24/7 peer support | Bervariasi | P3
+
+UNTUK KEPERLUAN MENDESAK (fraud, barang hilang, penipuan):
+Gunakan Live Chat atau Telepon 0800-TECHMART untuk respons tercepat.
+
+================================================================================
+[CHUNK::SUPPORT::002]
+TAGS: eskalasi, tiket, SLA, level support, penanganan keluhan
+SECTION: 7. Customer Support & Escalation Protocol
+================================================================================
+TINGKATAN ESKALASI TIKET & SLA:
+
+Level 1 (L1) — Pertanyaan Umum:
+  Jenis: Tracking, info produk, pertanyaan umum
+  Handler: CS Bot + Agent
+  Target SLA: Selesai dalam <1 jam
+
+Level 2 (L2) — Keluhan Transaksi:
+  Jenis: Dispute seller-buyer, komplain produk
+  Handler: Senior Agent
+  Target SLA: Selesai dalam <24 jam
+
+Level 3 (L3) — Fraud & Penipuan:
+  Jenis: Fraud terverifikasi, kasus penipuan, pelaporan
+  Handler: Tim Investigasi Khusus
+  Target SLA: Selesai dalam <72 jam
+
+Level 4 (L4) — Sengketa Besar:
+  Jenis: Sengketa >Rp 50 juta, kasus press/media, hukum
+  Handler: Management + Legal Team
+  Target SLA: Case-by-case
+
+================================================================================
+[CHUNK::LOYALTY::001]
+TAGS: membership, tier, silver, gold, platinum, bronze, loyalitas
+SECTION: 8. Program Loyalitas & Membership
+================================================================================
+TINGKATAN MEMBERSHIP TECHMART:
+
+Bronze (Free):
+  Syarat: Registrasi akun
+  TechCoins Multiplier: 1x
+  Benefit: Voucher selamat datang Rp 25.000
+
+Silver:
+  Syarat: Belanja Rp 2.000.000 dalam 6 bulan
+  TechCoins Multiplier: 1,5x
+  Benefit: Prioritas CS, early access sale 24 jam lebih awal
+
+Gold:
+  Syarat: Belanja Rp 10.000.000 dalam 6 bulan
+  TechCoins Multiplier: 2x
+  Benefit: Free ongkir semua transaksi, voucher ulang tahun
+
+Platinum:
+  Syarat: Belanja Rp 30.000.000 dalam 6 bulan
+  TechCoins Multiplier: 3x
+  Benefit: Dedicated account manager, gratis ongkir, invite-only event
+
+Elite (B2B):
+  Syarat: Akun bisnis terverifikasi
+  TechCoins Multiplier: 2,5x + NET-30
+  Benefit: Invoice, diskon khusus korporat, price negotiation
+
+================================================================================
+[CHUNK::SELLER::001]
+TAGS: seller, penjual, registrasi, verifikasi, daftar jual
+SECTION: 9. Kebijakan Penjual (Seller Policy)
+================================================================================
+REGISTRASI & VERIFIKASI SELLER:
+
+Tipe Seller:
+  - Individual       : KTP + foto selfie + KTP + rekening bank aktif
+  - Badan Usaha      : NIB/SIUP + NPWP perusahaan + akta pendirian + KTP PJ
+  - Brand Official   : Kontrak eksklusif + badge "Official Store"
+
+Proses Verifikasi:
+  - Individual       : 1–3 hari kerja
+  - Badan Usaha      : 3–7 hari kerja
+  - Official Store   : Negosiasi + review tim TechMart
+
+Komisi Platform:
+  - Tergantung kategori: 3%–8% dari nilai transaksi
+  - Detail di TechMart Seller Fee Sheet (login Seller Center)
+
+Settlement / Pencairan Dana:
+  - Transfer H+2 setelah order berstatus "Complete"
+  - Minimum pencairan: Rp 50.000
+  - Jadwal transfer: Setiap Senin dan Kamis pukul 14.00 WIB
+  - Seller baru: Dana di-hold 7 hari untuk 10 order pertama
+
+================================================================================
+[CHUNK::SELLER::002]
+TAGS: seller score, penalti, sanksi, pelanggaran, suspend, ban
+SECTION: 9. Kebijakan Penjual (Seller Policy)
+================================================================================
+PENILAIAN SELLER (SELLER SCORE 0–100):
+Faktor penilaian: respons rate, order completion rate, rating produk,
+tingkat keluhan, dan return rate.
+
+Status berdasarkan score:
+  Score >= 80  : Good Standing (toko berjalan normal)
+  Score 60–79  : Needs Improvement (peringatan & rekomendasi)
+  Score < 60   : Watchlist (monitoring ketat, fitur dibatasi)
+  Score < 40   : Auto-Suspend (toko non-aktif otomatis)
+
+SANKSI PELANGGARAN:
+Upload produk palsu    : Hapus listing → Suspend 30 hari → Ban permanen
+Harga inflated         : Koreksi paksa → Suspend 7 hari → Turun level
+Response rate <70%     : Peringatan → Turun ranking → Non-aktifkan toko
+Completion rate <90%   : Peringatan → Suspend 14 hari → Ban permanen
+Penipuan pembeli       : Suspend instan → Ban permanen → Lapor ke polisi
+Foto produk menyesatkan: Hapus foto → Suspend 7 hari → Suspend 30 hari
+
+================================================================================
+[CHUNK::FAQ_BUYER::001]
+TAGS: FAQ, buyer, pembeli, pertanyaan, produk asli, keaslian
+SECTION: 10. FAQ Komprehensif — Buyer
+AUDIENCE: buyer
+================================================================================
+Q: Bagaimana cara mengetahui produk asli di TechMart?
+
+A: Cari badge "Official Store" atau "TechMart Verified" di halaman produk.
+Produk dari Official Store memiliki jaminan keaslian 100%. Untuk produk dari
+seller individual, perhatikan:
+- Rating seller minimum 4,5 bintang
+- Ulasan pembeli dengan foto asli
+- Sertifikasi garansi resmi yang tertera
+- Stiker hologram TechMart Authenticity pada produk tertentu
+
+Jika masih ragu, gunakan fitur "Tanya Seller" di halaman produk atau hubungi
+CS TechMart via Live Chat.
+
+================================================================================
+[CHUNK::FAQ_BUYER::002]
+TAGS: FAQ, cicilan, installment, kredit, 0%, bunga
+SECTION: 10. FAQ Komprehensif — Buyer
+AUDIENCE: buyer
+================================================================================
+Q: Apakah bisa cicilan 0% untuk semua produk?
+
+A: Cicilan 0% tersedia untuk produk dengan harga minimum Rp 500.000 menggunakan
+kartu kredit BCA, Mandiri, BNI, atau BRI. Tenor yang tersedia:
+- 3 bulan, 6 bulan, 12 bulan, 24 bulan
+
+Tidak semua produk eligible cicilan 0%. Cek label "Cicilan 0%" di halaman
+produk sebelum checkout. Beberapa bank memiliki promo cicilan 0% khusus untuk
+tenor tertentu selama periode Flash Sale.
+
+Catatan: Cicilan kartu debit tidak tersedia. Untuk opsi lain tanpa kartu kredit,
+gunakan Akulaku, Kredivo, atau TechPay Later (Paylater).
+
+================================================================================
+[CHUNK::FAQ_BUYER::003]
+TAGS: FAQ, produk berbeda, tidak sesuai, salah kirim, deskripsi
+SECTION: 10. FAQ Komprehensif — Buyer
+AUDIENCE: buyer
+================================================================================
+Q: Produk yang saya terima berbeda dengan foto di listing, apa yang harus dilakukan?
+
+A: Segera hubungi CS TechMart dalam 14 hari melalui:
+- Live Chat (tercepat), ATAU
+- WhatsApp Business TechMart
+
+Lampirkan: foto produk yang diterima + foto packaging + nomor order.
+
+TechMart akan memproses return dan REFUND PENUH termasuk ongkir bolak-balik.
+PENTING: Jangan buang packaging original karena diperlukan untuk proses klaim.
+
+================================================================================
+[CHUNK::FAQ_BUYER::004]
+TAGS: FAQ, refund, pengembalian uang, lama refund, waktu refund
+SECTION: 10. FAQ Komprehensif — Buyer
+AUDIENCE: buyer
+================================================================================
+Q: Berapa lama proses refund setelah return disetujui?
+
+A: Setelah produk return diterima seller/gudang TechMart:
+- E-wallet & TechPay Wallet : 1–2 hari kerja
+- Transfer bank             : 3–5 hari kerja
+- Kartu kredit/debit        : 7–14 hari kerja (tergantung kebijakan bank)
+- TechCoins                 : Instan (langsung masuk ke akun)
+
+Jika refund belum diterima setelah melewati batas waktu di atas, hubungi CS
+TechMart dengan menyertakan nomor tiket return Anda.
+
+================================================================================
+[CHUNK::FAQ_BUYER::005]
+TAGS: FAQ, COD, bayar di tempat, aman, cash on delivery
+SECTION: 10. FAQ Komprehensif — Buyer
+AUDIENCE: buyer
+================================================================================
+Q: Apakah aman berbelanja dengan metode COD (Bayar di Tempat)?
+
+A: COD di TechMart aman karena dilindungi sistem TechShield — paket tidak
+diserahkan sebelum pembayaran dilakukan.
+
+Tips aman berbelanja COD:
+1. Periksa kondisi fisik paket SEBELUM membayar
+2. Buka segel di depan kurir (jangan setelah kurir pergi)
+3. Tolak paket jika packaging tampak rusak/mencurigakan
+4. Rekam video unboxing sebagai bukti kondisi produk
+
+COD hanya tersedia di area tertentu. Batas maksimal transaksi COD: Rp 5.000.000.
+
+================================================================================
+[CHUNK::FAQ_BUYER::006]
+TAGS: FAQ, tracking, lacak, status pengiriman, resi
+SECTION: 10. FAQ Komprehensif — Buyer
+AUDIENCE: buyer
+================================================================================
+Q: Bagaimana cara melacak status pengiriman pesanan saya?
+
+A: Cara melacak pesanan di TechMart:
+1. Buka aplikasi TechMart → "Pesanan Saya"
+2. Pilih pesanan yang ingin dilacak
+3. Klik "Lacak Paket" — tracking real-time akan tampil
+
+Alternatif:
+- Masukkan nomor resi di website kurir (JNE, J&T, SiCepat, dll.)
+- Atau di techmart.id/track-order
+
+Jika status tidak update selama 3 hari kerja berturut-turut, segera hubungi
+CS TechMart. Kemungkinan paket perlu investigasi ke pihak kurir.
+
+================================================================================
+[CHUNK::FAQ_SELLER::001]
+TAGS: FAQ, seller, bulk upload, upload massal, produk banyak
+SECTION: 10. FAQ Komprehensif — Seller
+AUDIENCE: seller
+================================================================================
+Q: Bagaimana cara upload produk dalam jumlah banyak (bulk upload)?
+
+A: Gunakan fitur Bulk Upload di Seller Center:
+1. Login ke Seller Center → Menu Produk → Bulk Upload
+2. Download template Excel yang tersedia
+3. Isi data: nama produk, SKU, harga, stok, deskripsi, kategori (ikuti format)
+4. Upload file Excel — validasi sistem membutuhkan 15–30 menit
+5. Perbaiki error yang ditandai sebelum submit final
+
+Untuk upload foto massal:
+- Gunakan Foto Studio TechMart (fitur rename otomatis), ATAU
+- Upload via link Google Drive (format: folder terstruktur per SKU)
+
+Maksimum 500 produk per file Bulk Upload.
+
+================================================================================
+[CHUNK::FAQ_SELLER::002]
+TAGS: FAQ, seller, pencairan dana, settlement, kapan cair
+SECTION: 10. FAQ Komprehensif — Seller
+AUDIENCE: seller
+================================================================================
+Q: Kapan dana penjualan saya bisa dicairkan?
+
+A: Dana dicairkan H+2 setelah status order berubah menjadi "Selesai":
+- "Selesai" terjadi saat pembeli konfirmasi terima, ATAU
+- Otomatis setelah 7 hari jika pembeli tidak konfirmasi
+
+Jadwal transfer: Senin dan Kamis pukul 14.00 WIB.
+Minimal penarikan: Rp 50.000.
+
+Catatan seller baru: Dana di-hold 7 hari untuk 10 order pertama sebagai
+verifikasi keandalan. Setelah 10 order, berlaku skema normal H+2.
+
+================================================================================
+[CHUNK::FAQ_SELLER::003]
+TAGS: FAQ, seller, visibilitas, ranking, SEO, produk tampil atas
+SECTION: 10. FAQ Komprehensif — Seller
+AUDIENCE: seller
+================================================================================
+Q: Bagaimana cara meningkatkan visibilitas produk di pencarian TechMart?
+
+A: Strategi meningkatkan ranking produk:
+1. Optimalkan judul dengan kata kunci relevan (gunakan Keyword Insight Tool
+   di Seller Center)
+2. Isi SEMUA atribut produk secara lengkap (deskripsi, spesifikasi, kategori)
+3. Upload minimal 5 foto berkualitas tinggi (background putih + detail)
+4. Set harga kompetitif menggunakan fitur Price Tracker
+5. Aktifkan Flash Deal minimal 2x seminggu
+6. Respons pertanyaan calon pembeli dalam <1 jam (menjaga response rate >90%)
+7. Kumpulkan ulasan positif dengan mendorong pembeli memberikan review
+8. Aktifkan iklan TechAds untuk produk unggulan
+
+================================================================================
+[CHUNK::GLOSSARY::001]
+TAGS: glosarium, istilah, glossary, definisi
+SECTION: 11. Glosarium Teknis
+================================================================================
+GLOSARIUM ISTILAH TECHMART:
+
+AOV (Average Order Value)  : Rata-rata nilai transaksi per order. TechMart: ~Rp 850.000
+COD (Cash on Delivery)     : Metode bayar di tempat saat produk diterima
+DOA (Dead on Arrival)      : Produk rusak/tidak berfungsi saat pertama kali diterima
+Escrow                     : Dana ditahan pihak ketiga hingga transaksi selesai
+Flash Sale                 : Diskon besar untuk waktu terbatas (2–6 jam)
+Fulfillment                : Proses penyimpanan, pengemasan, pengiriman oleh TechMart
+GMV (Gross Merchandise Value): Total nilai barang yang terjual melalui platform
+KYC (Know Your Customer)   : Proses verifikasi identitas pengguna/seller
+MAP (Minimum Advertised Price): Harga minimum yang boleh ditampilkan (brand tertentu)
+NPS (Net Promoter Score)   : Ukuran kepuasan pelanggan (-100 hingga 100)
+PDP (Product Detail Page)  : Halaman detail produk yang dilihat calon pembeli
+ROAS (Return on Ad Spend)  : Pendapatan per rupiah iklan yang dibelanjakan
+SKU (Stock Keeping Unit)   : Kode unik untuk setiap varian produk
+TechCoins                  : Mata uang virtual TechMart, 1 TechCoin = Rp 1
+TKDN                       : Tingkat Komponen Dalam Negeri (kandungan lokal produk)
+Whitelist                  : Daftar brand/produk yang telah diverifikasi keaslian
+Seller Center              : Dashboard manajemen untuk penjual di TechMart
+TechMart Shield            : Produk asuransi pengiriman TechMart untuk produk >Rp 5 juta
+TechPay                    : Dompet digital milik TechMart
+TechAds                    : Platform iklan berbayar untuk seller di TechMart
+Flash Deal                 : Program promosi kilat yang diajukan seller, kurasi TechMart
+Seller Score               : Nilai performa seller (0–100) yang mempengaruhi ranking toko
+
+================================================================================
+END OF knowledge.txt — TechMart AI RAG Knowledge Base v3.2.1
+Generated: 21 May 2026
+Total Chunks: 26
+================================================================================

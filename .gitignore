@@ -1,0 +1,4 @@
+.env
+chroma_db_techmart/
+__pycache__/
+*.pyc

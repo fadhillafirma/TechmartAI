@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TechMart AI — Asisten Belanja Cerdas</title>
+    <meta name="description"
+        content="TechMart AI Chatbot — Asisten virtual cerdas untuk marketplace elektronik dan gadget terkemuka di Indonesia.">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-wrapper" id="app-wrapper">
+
+        <!-- Sidebar Backdrop Overlay -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+        <!-- Sidebar Drawer (Slide-in dari Kiri) -->
+        <aside class="sidebar-drawer" id="sidebar-drawer">
+            <!-- Sidebar Header -->
+            <div class="sidebar-header">
+                <div class="sidebar-brand">
+                    <div>
+                        <h3>TechMart AI</h3>
+                        <span class="brand-ver">v1.2.0</span>
+                    </div>
+                </div>
+                <button class="sidebar-close-btn" id="sidebar-close-btn" aria-label="Tutup menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Sidebar Content -->
+            <div class="sidebar-content">
+
+                <!-- Section 1: Template Pertanyaan -->
+                <div class="sidebar-section">
+                    <h4 class="section-title">Template Pertanyaan</h4>
+                    <div class="template-list">
+                        <button class="template-btn" data-question="Bagaimana cara melacak pesanan saya?">
+                            <span class="btn-label">Lacak Pesanan</span>
+                        </button>
+                        <button class="template-btn" data-question="Apa saja metode pembayaran di TechMart?">
+                            <span class="btn-label">Metode Pembayaran</span>
+                        </button>
+                        <button class="template-btn" data-question="Bagaimana kebijakan garansi di TechMart?">
+                            <span class="btn-label">Kebijakan Garansi</span>
+                        </button>
+                        <button class="template-btn" data-question="Ada promo apa saja saat ini?">
+                            <span class="btn-label">Promo Terkini</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Section 2: Pengaturan -->
+                <div class="sidebar-section">
+                    <h4 class="section-title">Pengaturan</h4>
+                    <div class="settings-list">
+
+                        <!-- Clear Chat Button -->
+                        <button class="settings-btn danger-action" id="clear-chat-btn">
+                            <i class="fa-regular fa-trash-can settings-icon"></i>
+                            <span class="settings-label">Bersihkan Obrolan</span>
+                        </button>
+
+                        <!-- Theme Option -->
+                        <div class="settings-item">
+                            <div class="item-left">
+                                <i class="fa-solid fa-circle-half-stroke settings-icon"></i>
+                                <span class="settings-label">Tema Obrolan</span>
+                            </div>
+                            <select id="setting-theme" class="settings-select" aria-label="Tema">
+                                <option value="gelap" selected>Gelap</option>
+                                <option value="terang">Terang</option>
+                            </select>
+                        </div>
+
+                        <!-- Language Option -->
+                        <div class="settings-item">
+                            <div class="item-left">
+                                <i class="fa-solid fa-language settings-icon"></i>
+                                <span class="settings-label">Bahasa Asisten</span>
+                            </div>
+                            <select id="setting-language" class="settings-select" aria-label="Bahasa">
+                                <option value="id" selected>Indonesia</option>
+                                <option value="en">English</option>
+                            </select>
+                        </div>
+
+                        <!-- Tone Option -->
+                        <div class="settings-item">
+                            <div class="item-left">
+                                <i class="fa-solid fa-sliders settings-icon"></i>
+                                <span class="settings-label">Gaya Bahasa</span>
+                            </div>
+                            <select id="setting-tone" class="settings-select" aria-label="Gaya Bahasa">
+                                <option value="ramah" selected>Ramah</option>
+                                <option value="formal">Formal</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Footer Credit -->
+                <div class="sidebar-footer">
+                    <p>Didukung oleh Gemini AI</p>
+                    <p>© 2026 TechMart Indonesia</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Room Container -->
+        <div class="chat-container" id="chat-container">
+            <!-- Header -->
+            <header class="chat-header">
+                <div class="header-left">
+                    <button class="menu-btn" id="sidebar-toggle-btn" aria-label="Buka menu">
+                        <i class="fa-solid fa-bars-staggered"></i>
+                    </button>
+                    <div class="header-text">
+                        <h1>TechMart AI</h1>
+                        <p>Asisten Belanja Cerdas</p>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="menu-dots-btn" id="menu-dots-btn" aria-label="Menu lainnya">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Messages Area -->
+            <main class="chat-messages" id="chat-messages">
+                <!-- Welcome greetings will be dynamically appended here in script.js on load -->
+            </main>
+
+            <!-- Input Area -->
+            <footer class="chat-input-area">
+                <form id="chat-form" autocomplete="off">
+                    <div class="input-pill">
+                        <input type="text" id="user-input" placeholder="Tanyakan seputar TechMart..." autocomplete="off"
+                            aria-label="Ketik pesan">
+                        <div class="input-actions">
+                            <button type="button" class="input-action-btn" id="mic-btn" aria-label="Gunakan mikrofon">
+                                <i class="fa-solid fa-microphone"></i>
+                            </button>
+                            <button type="button" class="input-action-btn" id="attach-btn" aria-label="Tambah lampiran">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                            <button type="submit" id="send-btn" aria-label="Kirim pesan">
+                                <i class="fa-solid fa-arrow-up"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+                <div class="input-hint">
+
+                </div>
+            </footer>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
